@@ -44,6 +44,7 @@ A curated list of awesome JavaFX frameworks, libraries, books etc... .
 - [FluentFxCss](https://github.com/brunomnsilva/FluentFxCSS) - A fluent, type-safe CSS builder for JavaFX.
 - [FontAwesomeFX](https://bitbucket.org/Jerady/fontawesomefx) - FontAwesome in JavaFX with FontAwesomeFX.
 - [FormsFX](https://github.com/dlemmermann/FormsFX) - A framework for easily creating forms for a JavaFX UI.
+- [Foxglove](https://github.com/ctgnz/foxglove) - Renders SVG 1.1 into native JavaFX scene graph nodes, with no rasterising or native libraries, and supports SMIL animation.
 - [FroXty](https://github.com/iAmGio/froxty) - iOS frosty/translucent effect to JavaFX.
 - [FX-BorderlessScene](https://github.com/goxr3plus/FX-BorderlessScene) - Undecorated JavaFX Scene with implemented move, resize, minimise, maximise, close and Windows Aero Snap controls.
 - [FXFileChooser](https://oliver-loeffler.github.io/FXFileChooser/) - provides an alternative file chooser especially suitable for extreme large directories where an integrated live search and filtering can be helpful.
