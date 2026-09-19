@@ -78,6 +78,7 @@ A curated list of awesome JavaFX frameworks, libraries, books etc... .
 - [JFXtras](http://jfxtras.org/) - A supporting library for JavaFX, containing helper classes, extended layouts, controls and other interesting widgets.
 - [JideFX](https://github.com/jidesoft/jidefx-oss)- JideFX Common Layer is a collection of various extensions and utilities for to JavaFX platform. The JideFX Common Layer is the equivalent to the JIDE Common Layer in the JIDE components for Swing.
 - [JMetro](https://www.pixelduke.com/jmetro) - Modern theme (or look and feel) for JavaFX inspired by Microsoft Metro / Fluent Design System. It is used for instance in NASA's app: [Deep Space Trajectory Explorer](https://www.youtube.com/watch?v=MotQ1PC1xT8).
+- [JMSFX](https://github.com/ctgnz/jmsfx) - Renders NATO APP-6 Edition E military symbology as JavaFX scene graph nodes, with SVG and PNG export and a browser-based icon generator.
 - [jpro](https://www.jpro.one/) - JavaFX for the Browser. jpro is a new technology which brings Java back into the browser - without Java Plugin.
 - [JSilhouette](https://github.com/aalmiray/jsilhouette) - JSilhouette provides additional shapes for Java applications.
 - [JxBrowser](https://teamdev.com/jxbrowser) - JxBrowser is a commercial embedded browser component based on Chromium. Renders content exactly like Chromium, supports latest web standards. Work with DOM, JS, Network, Printing, Downloads, etc.
