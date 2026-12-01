@@ -300,6 +300,7 @@ We talk about the status of JavaFX on Mobile, and about the options for running 
 - [Boomega](https://github.com/Dansoftowner/Boomega) - A modern book explorer & catalog application
 - [Bounding Box Editor](https://github.com/mfl28/BoundingBoxEditor) - A multi-platform JavaFX image annotation application to create and edit ground-truth labels for object detection and segmentation machine learning models.
 - [Deep Space Trajectory Explorer](https://www.youtube.com/watch?v=MotQ1PC1xT8) - This is an application used by NASA. This tool allows a trajectory designer to identify, compare and export deep space 3 body system trajectories.
+- [Editora](https://github.com/adriandeleon/Editora) - A keyboard-driven, cross-platform programmer's text editor built with JavaFX and RichTextFX, with a command palette, LSP code intelligence, a debugger, Git integration and plugins.
 - [EPUBCheckFX](https://github.com/Wandmalfarbe/EPUBCheckFX) - A graphical application to validate `epub` files against the official EPUB specification.
 - [Everest](https://github.com/RohitAwate/Everest) - Everest (formerly RESTaurant) is an upcoming REST API testing client written in JavaFX. Looks like Postman but writen in Java.
 - [FX2048](https://github.com/brunoborges/fx2048) - The game 2048 built using JavaFX and Java 11.
